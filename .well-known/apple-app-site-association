@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "V5BUVH88R9.com.alstom.healthhubnotif",
+        "paths": [
+          "/oauth2/mobile-callback"
+        ]
+      }
+    ]
+  }
+}
